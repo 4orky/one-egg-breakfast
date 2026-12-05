@@ -1,6 +1,6 @@
 [![make.fun bounty badge](https://make.fun/badge/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22.svg)](https://make.fun/bounty/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22)
-[![make.fun rank badge](https://make.fun/badge/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22/4orky/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22/rank.svg)](https://make.fun/bounty/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22/leaderboard)
-[![make.fun reward badge](https://make.fun/badge/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22/4orky/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22/reward.svg)](https://make.fun/bounty/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22)
+[![make.fun rank badge](https://make.fun/badge/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22/4orky/one-egg-breakfast/rank.svg)](https://make.fun/bounty/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22/leaderboard)
+[![make.fun reward badge](https://make.fun/badge/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22/4orky/one-egg-breakfast/reward.svg)](https://make.fun/bounty/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22)
 # One Egg, One Legendary Breakfast: The Golden Cloud
 A single egg, whipped into a tall golden cloud with its deep-orange yolk tucked in the middle and spilling one golden drip down the side, set on a thick slice of buttered toasted sourdough. The plate is matte cream ceramic, scattered with chives and flaky sea salt, faint steam curling up in warm morning light, a linen napkin and fork alongside, a cup of coffee softly blurred behind it. One egg, already in the kitchen, turned into a whole breakfast table.
 ## How the plate was chosen
